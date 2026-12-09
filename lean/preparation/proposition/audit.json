@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Positive n permits a firing outcome. The strict angle endpoints implement the original degree interval (0, 180).",
+      "clause": "uniform-device-and-states",
+      "conclusion": "Both probes and their average use the same device and outcome space.",
+      "definitions": "Fin n indexes outcomes. Fin n → Bool indexes the tensor eigenbasis, and firing i multiplies each coefficient by exp(iθ(2x_i−1)).",
+      "dependencies": "The common unitary is represented diagonally in its eigenbasis. A common scalar phase cancels from all probabilities.",
+      "hypotheses": "Exactly one sensor fires with uniform prior. The phases are e^(±iθ), with θ strictly between zero and π.",
+      "nonvacuity": "n = 3 and θ = π/4 are allowed.",
+      "quantifiers": "Every positive sensor count, every admissible common unitary phase and every ordered pair of probes are quantified.",
+      "scope_and_credit": "Model from §2, pp. 2–3 of the fixed v6 preprint.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At n ≥ 1 the POVM with all identity mass at one outcome is feasible. The effect inequalities 0 ≤ M_i ≤ I and closed constraints give a compact feasible set.",
+      "clause": "minimum-error-objective",
+      "conclusion": "detectorSensorError is the optimal probability of error, so equal error and strict improvement compare optimized values.",
+      "definitions": "The objective of Eqs. (17)–(20) is one minus the supremum of the uniform mean of the real fired-state quadratic forms.",
+      "dependencies": "Finite-dimensional compactness and continuity identify the real supremum with the attained maximum. Positivity makes the quadratic form real.",
+      "hypotheses": "Every effect is positive semidefinite and their sum is the full identity.",
+      "nonvacuity": "For normalized probes, phase multiplication preserves norms and each outcome success is between zero and one.",
+      "quantifiers": "All one-effect-per-sensor POVMs on the entire tensor space enter the supremum.",
+      "scope_and_credit": "Zhan, Gupta and Hillery define global minimum-error discrimination in §2 and give the SDP in §6, p. 13.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Identical square arrays fail the premise even when phases differ.",
+      "clause": "normalization-and-difference",
+      "conclusion": "The premise admits any pair with different arrays of squared amplitudes.",
+      "definitions": "Complex.normSq is the coefficient modulus squared, and its sum is the squared norm in the orthonormal basis.",
+      "dependencies": "The word index comes from the fixed tensor eigenbasis in §2.",
+      "hypotheses": "Both initial pure states have norm one, and some indexed squared amplitudes differ.",
+      "nonvacuity": "The weight-one and weight-two layers have squares 1/3 and 0 at the same word of weight one.",
+      "quantifiers": "Both complex amplitude functions range over all basis words. The difference is existential at a common word.",
+      "scope_and_credit": "Hypothesis (i) of Conjecture 2 quantifies over any two probes, with the unequal squares at the same index.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Ties at a global minimum qualify as equal objective values.",
+      "clause": "equal-optimal-error",
+      "conclusion": "This is the value from which the conjecture asks for a strict decrease.",
+      "definitions": "P is minimum error for distinguishing the firing locations.",
+      "dependencies": "The same positivity, completeness and uniform-prior constraints define each optimum.",
+      "hypotheses": "Equality holds at the two probes as required by hypothesis (ii).",
+      "nonvacuity": "The fixed refutation proves that both three-sensor layers achieve the global optimum at π/4.",
+      "quantifiers": "The two optima use the same θ and an independent optimization over measurements for each probe.",
+      "scope_and_credit": "The source theorem applies the premise to sensor permutations. The conjecture itself gives equality of optima as its premise.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equality of the two probe errors makes comparison with either probe equivalent.",
+      "clause": "average-with-strict-improvement",
+      "conclusion": "The claim compares its minimum error strictly with the minimum error of the second probe.",
+      "definitions": "detectorSensorAverage takes the nonnegative square root of the arithmetic mean of the two modulus squares at each basis word.",
+      "dependencies": "The comparison uses the same device, global POVMs and equal prior.",
+      "hypotheses": "The average is normalized because the sum of the averaged squares is the mean of two unit sums.",
+      "nonvacuity": "A normalized average of the two optimal layers cannot have strictly smaller error.",
+      "quantifiers": "The conclusion is required for every pair satisfying the preceding premises.",
+      "scope_and_credit": "This is the strict comparison in §5, Conjecture 2, p. 11. The fixed TrureTuring result proves the negation.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "2587e2b5fb85217387aa5da1a9fbda23303a27bcac0019fc52d15f89a70f7918",
+  "repository": "lean4human/L4H-20261209-035344-14AD-DetectorSensorStrictAveraging",
+  "reviewer_operation": "site-review-l9926XdnNOKQEcMhB3uBZcr-Fw4lR4h3pv4soLMb4ko",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I checked §2 pp. 2–3, §5 Conjectures 1 and 2 and Theorem 3, §6 Eqs. (17)–(20), and the limits of §7–§9 against the frozen manuscript, both published translations and the fixed Target.lean. The registered proposition preserves the full quantifiers, phase convention, normalization, unequal squared amplitude at a shared basis word, equal optimal error, prescribed averaged state and strict comparison. The empirical study uses sensor renumberings while the conjecture quantifies over all pairs with its stated premises. Conjecture 1 has its own topic. The verified v1 statement provides the 2023 origin while the frozen text cites the fixed v6 source from 2024.",
+  "source_digest": "553c50dcd5d995c62af4e1cece60a5c496cfd22ed5593a7dcc1efc9e7c4421bd",
+  "target_id": "proposition"
+}
