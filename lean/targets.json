@@ -24,6 +24,30 @@
           "value": "定理 3 以严格不等式为前提，推导最优初态的系数平方对称性。此题判定两个最小错误率相同、系数平方数组不同的初态，在逐项平均系数平方后，是否必然得到严格更低的错误率。"
         }
       },
+      "review": {
+        "boundary_cases": "The endpoints zero and π are excluded by §2. At n = 1 the model has a sole measurement outcome and permits probes with different square arrays. The fixed upstream n = 0 case has one basis word and the unequal-square premise is impossible under normalization.",
+        "correspondence": {
+          "conclusion": "The average built by square-rooting the coordinatewise mean of the two squared amplitudes has strictly lower optimal error than the second input probe.",
+          "correspondence": "Each physical setup gives these eigenbasis coordinates up to a uniform global phase. Each admissible θ is realized by the corresponding diagonal unitary. Cyclicity of trace identifies the SDP summand with the real quadratic form. Compactness identifies the supremum with the SDP optimum.",
+          "definitions": "A Boolean basis word selects one of the two eigenvectors at each sensor. detectorSensorFire is the diagonal action of U on the firing tensor factor. DetectorSensorPOVM and detectorSensorError encode the full global minimum-error SDP.",
+          "hypotheses": "The same device has n ≥ 1 and 0 < θ < π. Both pure probes are normalized, their modulus squares differ somewhere, and their optimal errors agree.",
+          "reviewer": "site-review-l9926XdnNOKQEcMhB3uBZcr-Fw4lR4h3pv4soLMb4ko",
+          "scope": "This is minimum-error single-firing discrimination with uniform prior, in the full pure-state model of §2 and §5. §5 Conjecture 1 and the extensions in §8 and §9 have distinct objectives or hypotheses.",
+          "source_statement": "arXiv:2306.17401v6 §5, Conjecture 2, printed and PDF p. 11. HTML anchor Thmtheorem2a. Compare §2 and §6 Eqs. (17)–(20)."
+        },
+        "dependencies": "The target uses the pinned Mathlib complex exponential, real π, positive semidefinite matrices and real indexed suprema. The separate disproof imports the fixed TrureTuring theorem and transports the POVM success ranges in both directions.",
+        "domains": "Positive natural sensor count, complex amplitudes on Fin n → Bool, real angle in (0, π), one global positive semidefinite matrix effect per firing location.",
+        "evidence": {
+          "audit_sha256": "86de3320ede3f0de761b7e5557a6e25bdd3b7cfa087a2dda2610ba0842cb6a44",
+          "owner_pull_request": 1,
+          "proposal_sha256": "2587e2b5fb85217387aa5da1a9fbda23303a27bcac0019fc52d15f89a70f7918"
+        },
+        "nonvacuity": "For n = 3 and θ = π/4, normalized weight-one and weight-two Dicke probes differ in squares and attain equal optimal error. Their average is normalized.",
+        "preparer": "site-publication-d647a6f726ff3bca431ff7d9e4cc7fe05139026a",
+        "reviewer": "site-review-l9926XdnNOKQEcMhB3uBZcr-Fw4lR4h3pv4soLMb4ko",
+        "source_sha256": "553c50dcd5d995c62af4e1cece60a5c496cfd22ed5593a7dcc1efc9e7c4421bd",
+        "target_digest": "2f40d0bb3c03c678a9ac1f79d442de2fd14258706a30e24be2d815ef446e725b"
+      },
       "source": {
         "authors": [
           "Caitao Zhan",
@@ -36,7 +60,7 @@
         "revision": "d647a6f726ff3bca431ff7d9e4cc7fe05139026a",
         "sha256": "553c50dcd5d995c62af4e1cece60a5c496cfd22ed5593a7dcc1efc9e7c4421bd"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "2f40d0bb3c03c678a9ac1f79d442de2fd14258706a30e24be2d815ef446e725b"
     }
   }
