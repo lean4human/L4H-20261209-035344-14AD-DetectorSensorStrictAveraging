@@ -9,5 +9,35 @@
   "harness_revision": "3c7feca4c5b3db77c2eb837228d8c3240ce17095",
   "repository": "lean4human/L4H-20261209-035344-14AD-DetectorSensorStrictAveraging",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Given one common detector unitary $U$, let $|\\psi\\rangle=\\sum_x\\psi_x|x\\rangle$ and $|\\psi'\\rangle=\\sum_x\\psi'_x|x\\rangle$ be normalized pure initial states in the tensor-product eigenbasis of $U$. Suppose that $|\\psi_x|^2\\ne|\\psi'_x|^2$ for at least one basis word $x$ and that $P(|\\psi\\rangle,U)=P(|\\psi'\\rangle,U)$, where $P$ is the minimum error of identifying the firing sensor. Define\n$$\n|\\psi_{\\mathrm{avg}}\\rangle=\\sum_x\\sqrt{\\frac{|\\psi_x|^2+|\\psi'_x|^2}{2}}\\,|x\\rangle.\n$$\nDoes $P(|\\psi_{\\mathrm{avg}}\\rangle,U)<P(|\\psi'\\rangle,U)$ always hold?",
+          "title": "Zhan–Gupta–Hillery Conjecture 2 on Strict Improvement by Averaging Detector-Sensor States",
+          "value": "The strict inequality is the premise used in Theorem 3 to derive symmetry of the squared coefficients of optimal probes. Resolving it determines whether two distinct squared-amplitude arrays of equal minimum error necessarily admit a strict improvement by averaging."
+        },
+        "zh": {
+          "statement": "给定各探测器共同使用的酉算符 $U$。在由 $U$ 的本征基构成的张量积基底中，取归一化的纯初态 $|\\psi\\rangle=\\sum_x\\psi_x|x\\rangle$ 与 $|\\psi'\\rangle=\\sum_x\\psi'_x|x\\rangle$。设至少有一个基底指标 $x$ 满足 $|\\psi_x|^2\\ne|\\psi'_x|^2$，且 $P(|\\psi\\rangle,U)=P(|\\psi'\\rangle,U)$，其中 $P$ 是辨认触发传感器的最小错误率。定义\n$$\n|\\psi_{\\mathrm{avg}}\\rangle=\\sum_x\\sqrt{\\frac{|\\psi_x|^2+|\\psi'_x|^2}{2}}\\,|x\\rangle.\n$$\n是否总有 $P(|\\psi_{\\mathrm{avg}}\\rangle,U)<P(|\\psi'\\rangle,U)$？",
+          "title": "Zhan、Gupta 与 Hillery 猜想 2：探测传感器初态平均的严格改进",
+          "value": "定理 3 以严格不等式为前提，推导最优初态的系数平方对称性。此题判定两个最小错误率相同、系数平方数组不同的初态，在逐项平均系数平方后，是否必然得到严格更低的错误率。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Caitao Zhan",
+          "Himanshu Gupta",
+          "Mark Hillery"
+        ],
+        "locator": "arXiv:2306.17401v6. §5, Conjecture 2, printed p. 11. The setting and the minimum-error objective are defined in §2, printed pp. 2–3, and the POVM constraints are in §6, Eqs. (17)–(20), printed p. 13.",
+        "path": "README.md",
+        "prior_credit": "Caitao Zhan, Himanshu Gupta and Mark Hillery posed the conjecture in §5 and reported numerical evidence in §7. TrureTuring's fixed DetectorSensorStrictAveragingRefutation.result gives a three-sensor refutation using two globally optimal Dicke layers.",
+        "revision": "d647a6f726ff3bca431ff7d9e4cc7fe05139026a",
+        "sha256": "553c50dcd5d995c62af4e1cece60a5c496cfd22ed5593a7dcc1efc9e7c4421bd"
+      },
+      "state": "preparing",
+      "target_digest": "2f40d0bb3c03c678a9ac1f79d442de2fd14258706a30e24be2d815ef446e725b"
+    }
+  }
 }
